@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thimath Jayasuriya — Electrical &amp; Hardware Engineering Portfolio</title>
+  <meta name="description" content="Electrical Engineering portfolio of Thimath Jayasuriya: custom PCB design, embedded systems, power electronics, robotics, and CAD prototyping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Thimath Jayasuriya</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Electrical Engineering • UT Dallas (Class of 2029)</p>
+          <h1>Designing &amp; building reliable hardware from schematic to prototype.</h1>
+          <p class="lead">
+            Sophomore Electrical Engineering student focused on <strong>custom PCB design</strong>,
+            <strong>power electronics</strong>, <strong>embedded systems</strong>, and <strong>rapid CAD/3D prototyping</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="assets/files/MATLAB_Onramp_Certificate.pdf" target="_blank" rel="noopener">MATLAB Certificate (PDF)</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Snapshot">
+          <div class="spec-row"><span>Location</span><strong>Allen / Dallas, TX</strong></div>
+          <div class="spec-row"><span>Degree</span><strong>B.S. Electrical Engineering</strong></div>
+          <div class="spec-row"><span>University</span><strong>UT Dallas (Expected May 2029)</strong></div>
+          <div class="spec-row"><span>GPA</span><strong>3.474 / 4.0</strong></div>
+          <div class="spec-row"><span>PCB &amp; CAD</span><strong>EasyEDA, KiCad, Altium*, Fusion 360, AutoCAD 2D</strong></div>
+          <div class="spec-row"><span>Lab &amp; Fab</span><strong>SMD Soldering, Bambu Lab 3D Printing</strong></div>
+          <p class="spec-footnote">*Currently learning Altium Designer</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Engineering Work</p>
+            <h2>Hardware, PCB &amp; Embedded Projects</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter-btn is-active" data-filter="all">All (5)</button>
+            <button class="filter-btn" data-filter="pcb">PCB &amp; Power</button>
+            <button class="filter-btn" data-filter="embedded">Embedded</button>
+            <button class="filter-btn" data-filter="cad">CAD &amp; Mechanical</button>
+          </div>
+        </div>
+
+        <div class="project-list">
+
+          <!-- Project 1: Float ROV -->
+          <article class="project-card" data-tags="pcb embedded">
+            <div class="project-gallery gallery-3">
+              <figure>
+                <img src="assets/images/float-rov-schematic.jpg" alt="EasyEDA schematic for the Float ROV custom 2-layer PCB" loading="lazy" data-zoom />
+                <figcaption>EasyEDA Schematic (V1.0)</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/images/float-rov-pcb-top.jpg" alt="Top copper layer and component layout of Float PCB" loading="lazy" data-zoom />
+                <figcaption>Top Layer Layout</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/images/float-rov-pcb-bottom.jpg" alt="Bottom copper layer and routing of Float PCB" loading="lazy" data-zoom />
+                <figcaption>Bottom Layer Layout</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-active">Active • Aug 2026 – Present</span>
+                <span class="meta-org">Student Club Project</span>
+              </div>
+              <h3>Float ROV — Custom Power &amp; Sensor Interface PCB</h3>
+              <p>
+                Core processing, power-conditioning, and sensor-interface 2-layer PCB for an autonomous underwater probe.
+                Built around an <strong>ESP32-DevKitC-32E</strong> with dual 4-pin <strong>I2C</strong> sensor headers,
+                a <strong>PWM</strong> motor control connector, and front-end power protection.
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Power &amp; Protection Stage:</strong> Designed 12V XT30 input with a resettable PTC fuse (<code>MF-LSMF300/24X-2</code>), slide switch, <code>DMP3099L</code> P-channel MOSFET reverse-polarity protection, <code>SMAJ16A</code> TVS clamping, and an <code>LM2596</code> step-down buck converter stage.</li>
+                <li><strong>Pre-Fab Design Review &amp; Bring-Up:</strong> Audited schematic and 2-layer copper pours to catch fixed-12V vs. 5V regulator feedback, switching catch-diode recovery, MOSFET pinout, thermal via, and antenna keepout issues prior to fabrication; running I2C bus bring-up testing.</li>
+              </ul>
+              <div class="tag-row">
+                <span>EasyEDA</span><span>KiCad</span><span>ESP32</span><span>LM2596 Buck</span><span>DMP3099L</span><span>I2C / PWM</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Trivia Bot -->
+          <article class="project-card" data-tags="pcb embedded cad">
+            <div class="project-gallery gallery-2">
+              <figure>
+                <img src="assets/images/trivia-bot-cad.png" alt="3D CAD render of the Trivia Bot enclosure showing screen cutout, antenna, and base" loading="lazy" data-zoom />
+                <figcaption>3D CAD Enclosure (<code>trivia-bot.stl</code>)</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/images/trivia-bot-diagram.png" alt="Trivia Bot desk ornament architecture diagram with ESP32-C6, USB power, LCD, audio, and 4 input buttons" loading="lazy" data-zoom />
+                <figcaption>System Block Diagram &amp; Concept Sketch</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-active">Currently Building • Winter 2026</span>
+                <span class="meta-org">Charity Build (Hermitcraft / Gamers Outreach)</span>
+              </div>
+              <h3>Trivia Bot — USB-Powered Interactive Desk Robot</h3>
+              <p>
+                Compact interactive desktop robot modeled after the <em>Trivia Bot</em> from the Life Series,
+                being designed and built as a safe, battery-free community charity donation.
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Safe Low-Voltage Architecture:</strong> Powered purely via <code>3V–5V</code> USB (no internal Li-ion battery) driving an <strong>ESP32-C6</strong> controller, ~3&Prime; face LCD display, integrated speaker/audio module, and 4 tactile input switches.</li>
+                <li><strong>Custom PCB &amp; 3D Enclosure:</strong> Designing a custom interconnect PCB alongside a multi-part 3D-printed chassis (<code>trivia-bot.stl</code>) for compact desk assembly.</li>
+              </ul>
+              <div class="project-actions">
+                <a class="link-pill" href="assets/files/trivia-bot.stl" download>Download CAD Enclosure (.STL)</a>
+              </div>
+              <div class="tag-row">
+                <span>ESP32-C6</span><span>Custom PCB</span><span>3D Printing</span><span>USB 3–5V</span><span>LCD &amp; Audio</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Quadcopters -->
+          <article class="project-card" data-tags="pcb embedded cad">
+            <div class="project-gallery gallery-3">
+              <figure>
+                <img src="assets/images/drone-fpv-kit.jpg" alt="Carbon-fiber FPV quadcopter with Flysky FS-i6 transmitter and ground monitor" loading="lazy" data-zoom />
+                <figcaption>F405 Carbon-Fiber FPV Build &amp; FS-i6</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/images/drone-f450-bench.jpg" alt="F450 quadcopter on electronics workbench with 30A ESCs and Arduino test rig" loading="lazy" data-zoom />
+                <figcaption>F450 ESC &amp; Current Bench Testing</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/images/drone-f450-top.jpg" alt="Full overhead view of F450 quadcopter with brushless motors and XT60 power lead" loading="lazy" data-zoom />
+                <figcaption>F450 Airframe &amp; Power Distribution</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge">May 2026 – Jul 2026</span>
+                <span class="meta-org">Personal Builds</span>
+              </div>
+              <h3>Custom RC Quadcopters (F405 FPV &amp; F450 Testbed)</h3>
+              <p>
+                Built and flight-tuned two multirotor platforms covering PID flight control, high-current brushless ESC wiring,
+                and custom 3D-printed structural integration.
+              </p>
+              <ul class="bullet-list">
+                <li><strong>F405 FPV Quadcopter:</strong> Integrated an <strong>F405 flight controller</strong>, PID control loops, XT60 LiPo power distribution, and <strong>Flysky FS-i6</strong> RF telemetry with custom <strong>Fusion 360</strong> mounts printed on a <strong>Bambu Lab</strong> 3D printer.</li>
+                <li><strong>F450 Hardware Testbed:</strong> Wired four brushless motors with <code>30A</code> ESCs on an F450 frame (<code>2200mAh</code> LiPo) and built an Arduino-based bench setup to safely isolate and characterize per-ESC motor current draw.</li>
+              </ul>
+              <div class="tag-row">
+                <span>F405 Flight Controller</span><span>PID Loops</span><span>30A ESCs</span><span>Fusion 360</span><span>Bambu Lab 3D</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: NASA HUNCH -->
+          <article class="project-card" data-tags="embedded cad">
+            <div class="project-gallery gallery-2">
+              <figure>
+                <img src="assets/images/nasa-hunch-expo.jpg" alt="NASA HUNCH D&amp;P CDR 26 exhibition table with poster and prototypes" loading="lazy" data-zoom />
+                <figcaption>NASA HUNCH National Exhibition (D&amp;P CDR 26)</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/images/nasa-hunch-lunar-lifeline.jpg" alt="Lunar Lifeline poster with rotary drum and mechanical vibration filter prototypes" loading="lazy" data-zoom />
+                <figcaption>Lunar Lifeline Multi-Phase Prototypes</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge badge-award">National Finalist • Sep 2024 – May 2025</span>
+                <span class="meta-org">NASA HUNCH • Allen High School</span>
+              </div>
+              <h3>NASA HUNCH — &ldquo;Lunar Lifeline&rdquo; Regolith Separation System</h3>
+              <p>
+                Team-engineered mechanical vibration and rotary separation hardware designed to extract lunar ice regolith
+                for the NASA HUNCH program, earning recognition as a <strong>National Finalist</strong>.
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Three-Phase Prototyping:</strong> Evaluated Chladni plate vibrational sorting (Phase I), a 3D-printed perforated centrifugal drum (Phase II), and a multi-stage vibration mesh filter (Phase III).</li>
+                <li><strong>Fabrication &amp; Control:</strong> Produced <strong>AutoCAD 2D</strong> fabrication drawings and implemented <strong>Arduino</strong>-controlled actuation and bench testing, presenting results to aerospace reviewers.</li>
+              </ul>
+              <div class="tag-row">
+                <span>AutoCAD 2D</span><span>Arduino</span><span>Mechanical Prototyping</span><span>Technical Presentation</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Arduino I2C Bench -->
+          <article class="project-card" data-tags="embedded">
+            <div class="project-gallery gallery-1">
+              <figure>
+                <img src="assets/images/arduino-i2c-bench.jpg" alt="Arduino Nano on breadboard wired via I2C to sensor breakout board" loading="lazy" data-zoom />
+                <figcaption>Arduino Nano I2C Sensor Bring-Up</figcaption>
+              </figure>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="badge">Ongoing Bench Work</span>
+                <span class="meta-org">Home Electronics Lab</span>
+              </div>
+              <h3>Breadboard Bring-Up &amp; SMD Rework Lab</h3>
+              <p>
+                Maintaining a home hardware workbench equipped with an <strong>SMD soldering station</strong> for assembling,
+                reworking, and debugging custom PCBs and microcontroller sensor buses.
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Sensor &amp; Bus Verification:</strong> Breadboarded USB-C <strong>Arduino Nano</strong> test rigs wired over 4-pin power and I2C lines to isolate sensor communication faults prior to PCB integration.</li>
+              </ul>
+              <div class="tag-row">
+                <span>SMD Soldering</span><span>Arduino Nano</span><span>I2C Debugging</span><span>Hardware Bring-Up</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">Capabilities</p>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>PCB &amp; Power Hardware</h3>
+            <p>EasyEDA (schematic capture &amp; 2-layer PCB layout), KiCad, Altium Designer (in progress), SMD soldering &amp; rework, buck converters (<code>LM2596</code>), MOSFET reverse-polarity &amp; PTC/TVS protection, circuit debugging.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Embedded &amp; Controls</h3>
+            <p>ESP32 (<code>ESP32-DevKitC-32E</code>, <code>ESP32-C6</code>), Arduino / Arduino Nano, F405 flight controller (PID loops), I2C &amp; PWM interfaces, MATLAB (100% Onramp completed).</p>
+          </div>
+          <div class="skill-box">
+            <h3>CAD &amp; Rapid Prototyping</h3>
+            <p>AutoCAD 2D (fabrication drawings), Fusion 360 (3D modeling), Bambu Lab 3D printing, electromechanical assembly &amp; test fixtures.</p>
+          </div>
+          <div class="skill-box">
+            <h3>Communication &amp; Languages</h3>
+            <p>National technical exhibition presenter (NASA HUNCH Finalist), solo-shift retail accountability, technical documentation. Fluent in English and Sinhala.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certs -->
+    <section id="education" class="section">
+      <div class="container edu-grid">
+        <div class="edu-card">
+          <p class="eyebrow">Education</p>
+          <h3>The University of Texas at Dallas</h3>
+          <p class="muted">Richardson, TX • Expected May 2029</p>
+          <p><strong>Bachelor in Electrical Engineering</strong> — GPA: 3.474</p>
+          <p class="muted"><strong>Relevant Coursework:</strong> Intro to Electrical &amp; Computer Engineering I &amp; II, Intro to Programming, Electromagnetism &amp; Waves, Probability &amp; Statistics, Differential Equations, Linear Algebra, Multivariable Calculus</p>
+          <hr />
+          <h4>Allen High School</h4>
+          <p class="muted">Allen, TX • May 2025</p>
+          <p>High School Diploma (Engineering &amp; Technology; Astronomy)</p>
+        </div>
+        <div class="edu-card">
+          <p class="eyebrow">Certificates &amp; Experience</p>
+          <h3>Training &amp; Work</h3>
+          <ul class="bullet-list">
+            <li><strong>MATLAB Onramp (MathWorks):</strong> Completed 100% on October 3, 2025 — <a href="assets/files/MATLAB_Onramp_Certificate.pdf" target="_blank" rel="noopener">View Certificate (PDF)</a>.</li>
+            <li><strong>Altium Designer PCB Design:</strong> Self-directed training (In Progress).</li>
+            <li><strong>Retail Associate — Braum&rsquo;s</strong> (08/2025 – 06/2026): Executed daily store operations and inventory upkeep during solo shifts.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Open to Summer 2027 Electrical, Hardware &amp; MEP Internships</h2>
+          <p class="muted">Allen, TX &bull; Willing to relocate anywhere in the U.S.</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:dal439087@UTDallas.edu">dal439087@UTDallas.edu</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/thimath.j" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Thimath Jayasuriya &bull; Built for GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- Image Zoom Modal -->
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Image preview">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
