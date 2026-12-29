@@ -9,8 +9,4 @@ Static GitHub Pages portfolio showcasing custom PCB design, embedded systems, ro
 - **NASA HUNCH — "Lunar Lifeline"** (National Finalist lunar ice regolith separation system, AutoCAD 2D, Arduino)
 - **Breadboard Bring-Up & SMD Rework Lab** (Arduino Nano I2C sensor testing, SMD soldering station)
 
-## How to Host Free on GitHub Pages
-1. Create a free account at [github.com](https://github.com) (e.g. username `thimath-j`).
-2. Click **+** -> **New repository** and name it `<your-username>.github.io` (Public).
-3. Click **Add file** -> **Upload files**, drag everything inside `portfolio-site/` (`index.html`, `styles.css`, `script.js`, `.nojekyll`, `README.md`, and `assets/`), and click **Commit changes**.
-4. Wait ~1 minute and visit `https://<your-username>.github.io` — then add that URL to your resume header!
+
